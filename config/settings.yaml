@@ -1,0 +1,33 @@
+# PaperBoom Global Settings
+
+# Search settings
+search:
+  arxiv_base_url: "http://export.arxiv.org/api/query"
+  default_max_results: 50
+  max_results_limit: 200
+  request_delay_seconds: 3  # Respect arXiv rate limiting
+
+# Filtering settings
+filter:
+  default_min_relevance: 0.3  # 0.0 - 1.0
+  relevance_algorithm: "keyword_match"  # keyword_match or semantic_scholar
+
+# Zotero settings
+zotero:
+  default_collection: "PaperBoom"
+  create_collection_if_not_exists: true
+  batch_size: 50  # Items per batch import
+  skip_duplicates: true
+
+# Organization settings
+organize:
+  auto_categorize: true
+  auto_tag: true
+  check_duplicates: true
+  duplicate_check_fields: ["doi", "arxiv_id", "title"]
+
+# Output settings
+output:
+  save_report: true
+  report_format: "markdown"
+  log_level: "INFO"  # DEBUG, INFO, WARNING, ERROR

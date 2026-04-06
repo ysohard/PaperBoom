@@ -1,0 +1,113 @@
+# PaperBoom Category Configuration
+# Papers will be automatically sorted into collections based on keyword matching
+
+categories:
+  - name: "Computer Vision"
+    keywords:
+      - "image"
+      - "vision"
+      - "detection"
+      - "segmentation"
+      - "CNN"
+      - "ViT"
+      - "convolutional"
+      - "visual"
+      - "object detection"
+      - "face recognition"
+      - "optical flow"
+      - "depth estimation"
+    arxiv_categories:
+      - "cs.CV"
+
+  - name: "Natural Language Processing"
+    keywords:
+      - "language"
+      - "text"
+      - "NLP"
+      - "transformer"
+      - "BERT"
+      - "GPT"
+      - "generation"
+      - "translation"
+      - "sentiment"
+      - "named entity"
+      - "question answering"
+      - "summarization"
+    arxiv_categories:
+      - "cs.CL"
+
+  - name: "Machine Learning"
+    keywords:
+      - "learning"
+      - "neural network"
+      - "deep learning"
+      - "optimization"
+      - "gradient"
+      - "backpropagation"
+      - "regularization"
+      - "ensemble"
+      - "random forest"
+      - "XGBoost"
+    arxiv_categories:
+      - "cs.LG"
+      - "stat.ML"
+
+  - name: "Reinforcement Learning"
+    keywords:
+      - "reinforcement"
+      - "policy"
+      - "agent"
+      - "reward"
+      - "MDP"
+      - "Q-learning"
+      - "actor-critic"
+      - "PPO"
+      - "SAC"
+      - "DQN"
+      - "exploration"
+      - "exploitation"
+    arxiv_categories:
+      - "cs.LG"
+
+  - name: "Robotics"
+    keywords:
+      - "robot"
+      - "robotics"
+      - "manipulation"
+      - "navigation"
+      - "SLAM"
+      - "kinematics"
+      - "path planning"
+      - "control"
+    arxiv_categories:
+      - "cs.RO"
+
+  - name: "Speech & Audio"
+    keywords:
+      - "speech"
+      - "audio"
+      - "voice"
+      - "ASR"
+      - "TTS"
+      - "recognition"
+      - "synthesis"
+      - "speaker"
+    arxiv_categories:
+      - "eess.AS"
+
+  - name: "Multimodal"
+    keywords:
+      - "multimodal"
+      - "vision-language"
+      - "image-text"
+      - "CLIP"
+      - "cross-modal"
+      - "retrieval"
+    arxiv_categories:
+      - "cs.CV"
+      - "cs.CL"
+
+  - name: "General AI"
+    keywords: []
+    arxiv_categories:
+      - "cs.AI"

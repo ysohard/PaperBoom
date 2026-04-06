@@ -1,0 +1,57 @@
+# PaperBoom Tag Configuration
+# Automatic tag generation rules for imported papers
+
+auto_tags:
+  # Tag based on arXiv primary category
+  - type: "arxiv_category"
+    format: "area:{value}"
+    field: "arxiv_primary_category"
+
+  # Tag based on publication year
+  - type: "year"
+    format: "year:{}"
+    field: "published_year"
+
+  # Tag based on team size
+  - type: "team_size"
+    field: "author_count"
+    rules:
+      - condition: ">= 10"
+        tag: "large-team"
+      - condition: ">= 5"
+        tag: "medium-team"
+      - condition: "< 5"
+        tag: "small-team"
+
+  # Tag based on arXiv version
+  - type: "version"
+    field: "arxiv_version"
+    rules:
+      - condition: "v1"
+        tag: "new"
+      - condition: "default"
+        tag: "revised"
+
+  # Priority tags based on citation count (if using Semantic Scholar)
+  - type: "citation_impact"
+    field: "citation_count"
+    rules:
+      - condition: ">= 100"
+        tag: "highly-cited"
+      - condition: ">= 50"
+        tag: "influential"
+      - condition: ">= 10"
+        tag: "notable"
+
+# Custom keyword-based tags
+keyword_tags:
+  - keywords: ["survey", "review", "benchmark"]
+    tag: "survey"
+  - keywords: ["dataset", "corpus", "benchmark"]
+    tag: "with-dataset"
+  - keywords: ["SOTA", "state-of-the-art", "new record"]
+    tag: "SOTA"
+  - keywords: ["real-time", "efficient", "fast", "lightweight"]
+    tag: "efficient"
+  - keywords: ["anomaly detection", "few-shot", "zero-shot"]
+    tag: "low-data"

@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(pip install:*)",
+      "Bash(py --version)",
+      "Bash(py -m pip --version)",
+      "Bash(\"/c/Users/m1356/AppData/Local/Microsoft/WindowsApps/python\" --version)",
+      "Read(//c/Program Files/**)",
+      "Read(//c/Users/m1356/.pyenv/pyenv-win/**)"
+    ]
+  }
+}
