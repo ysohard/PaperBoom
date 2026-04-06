@@ -41,7 +41,7 @@ Thumbs.db
 
 # Reports
 reports/
-*.md
+reports/*.md
 
 # Logs
 *.log
