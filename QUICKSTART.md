@@ -3,7 +3,7 @@
 ## 已配置完成 ✅
 
 - **Conda 环境**: `paperboom` (Python 3.10)
-- **Zotero User ID**: 19143407
+- **Zotero User ID**: your_user_id_here
 - **Zotero API Key**: 已配置
 
 ## 使用方式
